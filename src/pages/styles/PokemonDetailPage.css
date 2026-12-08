@@ -414,3 +414,32 @@
 .color-shadow-type {
   background-color: #0d1211;
 }
+
+.pokedetail__navigation {
+  width: 89%;
+  margin: 1.5rem auto 0;
+}
+
+.pokedetail__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.5rem 0.85rem;
+  border: 1px solid #91172e;
+  border-radius: 0.45rem;
+  color: #91172e;
+  background-color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.pokedetail__back:hover {
+  background-color: #fff1f2;
+  text-decoration: underline;
+}
+
+.pokedetail__back:focus-visible {
+  outline: 2px solid #91172e;
+  outline-offset: 3px;
+}

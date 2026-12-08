@@ -1,4 +1,5 @@
 import { useParams } from "react-router";
+import { Link } from "react-router-dom";
 import useFetch from "../hooks/useFetch";
 import { useEffect } from "react";
 import "./styles/PokemonDetailPage.css";
@@ -24,6 +25,11 @@ const PokemonDetailPage = () => {
   return (
     <div className="">
       <Header />
+      <nav className="pokedetail__navigation" aria-label="Pokédex navigation">
+        <Link className="pokedetail__back" to="/pokedex">
+          <span aria-hidden="true">←</span> Back to Pokédex
+        </Link>
+      </nav>
       <div className="container__Pokedetail">
         <header
           className={`card__header__pokedetail bg-${pokemon?.types[0].type.name}`}
@@ -79,7 +85,7 @@ const PokemonDetailPage = () => {
           <div className="container__stat">
             <h2>Stats </h2>
             <hr />
-            <img src="/pokeballgrey.png" alt="" />
+            <img src={`${import.meta.env.BASE_URL}pokeballgrey.png`} alt="" />
           </div>
 
           {pokemon?.stats.map((stat) => (
@@ -106,7 +112,7 @@ const PokemonDetailPage = () => {
         <div className="container__stat">
           <h2>Movements</h2>
           <hr />
-          <img src="/pokeballgrey.png" alt="" />
+          <img src={`${import.meta.env.BASE_URL}pokeballgrey.png`} alt="" />
         </div>
 
         <ul className="list__movements">
