@@ -24,3 +24,110 @@ img {
 input, button, select {
     font-family: inherit;
 }
+
+:root {
+    color-scheme: light dark;
+    --poke-page: #ffffff;
+    --poke-surface: #ffffff;
+    --poke-soft: #f0f2f5;
+    --poke-text: #172131;
+    --poke-muted: #48566b;
+    --poke-edge: #6b7789;
+    --poke-accent: #a12337;
+    --poke-button: #a12337;
+    --poke-button-text: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --poke-page: #141a24;
+        --poke-surface: #202938;
+        --poke-soft: #2b384a;
+        --poke-text: #f3f6fd;
+        --poke-muted: #c0cbdc;
+        --poke-edge: #8a99ac;
+        --poke-accent: #ffabb6;
+        --poke-button: #ffabb6;
+        --poke-button-text: #381019;
+    }
+}
+
+html, body {
+    background-color: var(--poke-page);
+    color: var(--poke-text);
+}
+
+.list-pokemons .card,
+.container__Pokedetail {
+    background-color: var(--poke-surface);
+    color: var(--poke-text);
+}
+
+.list-pokemons .card__name,
+.list-pokemons .card__stat__value {
+    color: var(--poke-text);
+}
+
+.greeting .greeting-text {
+    color: var(--poke-accent);
+}
+
+.greeting .greeting-text .greetin_text_span {
+    color: var(--poke-text);
+}
+
+.container__Pokedetail .stat__title {
+    color: var(--poke-muted);
+}
+
+.container__Pokedetail .type__content > div,
+.container__Pokedetail .ability__content > div,
+.container__Pokedetail .list__movements li,
+.container__Pokedetail .barra-progreso-container {
+    background-color: var(--poke-soft);
+    color: var(--poke-text);
+    border-color: var(--poke-edge);
+}
+
+input.input__HomePage,
+input.search__input,
+select.select_container,
+.pagination .btn__Page {
+    background-color: var(--poke-surface);
+    color: var(--poke-text);
+    border: 1px solid var(--poke-edge);
+}
+
+input::placeholder {
+    color: var(--poke-muted);
+    opacity: 1;
+}
+
+.button__HomePage,
+.button__search,
+.pagination .btn__Change.active,
+.pagination .page-item.active button {
+    background-color: var(--poke-button);
+    color: var(--poke-button-text);
+}
+
+.pagination .btn__Change.inactive {
+    background-color: var(--poke-soft);
+    color: var(--poke-muted);
+}
+
+a.pokedetail__back {
+    border-color: var(--poke-accent);
+    background-color: var(--poke-surface);
+    color: var(--poke-accent);
+}
+
+a.pokedetail__back:hover {
+    background-color: var(--poke-soft);
+}
+
+:where(a, button, input, select):focus-visible,
+a.pokedetail__back:focus-visible {
+    outline: 2px solid var(--poke-accent);
+    outline-offset: 3px;
+}
