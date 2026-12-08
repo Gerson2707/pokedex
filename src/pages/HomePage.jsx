@@ -4,7 +4,7 @@ const HomePage = () => {
   return (
     <div>
       <div className="container__HomePage">
-        <img className="img_pokedex-HP" src="./pokedex.png" alt="" />
+        <img className="img_pokedex-HP" src={`${import.meta.env.BASE_URL}pokedex.png`} alt="" />
 
         <h2>Hi trainer!</h2>
         <p>To see pokemon's information tell me your trainer name</p>
